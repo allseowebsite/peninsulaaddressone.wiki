@@ -26,7 +26,7 @@ The area of the venture is extremely key in nature. It will be arranged in Gahun
 
 
 
-Peninsula Address One Pune
+<a href="http://peninsulaaddressonepune.in/">Peninsula Address One Pune</a>
 
 
 
@@ -69,13 +69,5 @@ http://peninsulaaddressonepune.in/
 More New Launch
 
 
-
-Godrej Active
-
-Godrej 25 Hinjewadi
-
-Godrej 7 Joka
-
-Godrej Reflections
 
 
